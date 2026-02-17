@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Taste of India - Home</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+<div class="logo">🍽 Taste of India</div>
+<div class="nav-right">
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="cart.html">Cart</a>
+<a href="login.html" id="loginBtn">Login</a>
+</nav>
+<div class="profile-nav" id="profileNav" onclick="toggleDropdown()">
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+<span id="navUser">User</span>
+<div class="dropdown" id="dropdown">
+<a href="index.html">Profile</a>
+<a onclick="logout()">Logout</a>
+</div>
+</div>
+</div>
+</header>
+<!-- HOME -->
+<div id="home">
+<h1>Welcome to Taste of India</h1>
+<p>Delicious food delivered fast</p>
+<br>
+<button class="btn" onclick="location.href='menu.html'">View Menu</button> 
+<button class="btn" onclick="location.href='menu.html'">Order Now</button>
+</div>
+<footer>
+<p>© 2026 Taste of India</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cart - Taste of India</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<script src="script.js" defer></script>
+</head>
+<body>
+<!-- HEADER -->
+<header>
+<div class="logo">🍽 Taste of India</div>
+<div class="nav-right">
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="cart.html">Cart</a>
+<a href="login.html" id="loginBtn">Login</a>
+</nav>
+<div class="profile-nav" id="profileNav" onclick="toggleDropdown()">
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+<span id="navUser">User</span>
+<div class="dropdown" id="dropdown">
+<a href="index.html">Profile</a>
+<a onclick="logout()">Logout</a>
+</div>
+</div>
+</div>
+</header>
+<!-- CART -->
+<div class="box">
+<h2>Your Cart</h2>
+<table>
+<thead>
+<tr>
+<th>Food</th>
+<th>Price</th>
+</tr>
+</thead>
+<tbody id="cartTable"></tbody>
+</table>
+<hr>
+<h3>Total: ₹<span id="total">0</span></h3>
+<br>
+<button class="btn" onclick="location.href='order.html'">
+Proceed to Order
+</button>
+</div>
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Taste of India</p>
+</footer>
+</body>
+</html>

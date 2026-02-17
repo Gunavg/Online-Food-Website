@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Order - Taste of India</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<script src="script.js" defer></script>
+</head>
+<body>
+<!-- HEADER -->
+<header>
+<div class="logo">🍽 Taste of India</div>
+<div class="nav-right">
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="cart.html">Cart</a>
+<a href="login.html" id="loginBtn">Login</a>
+</nav>
+<div class="profile-nav" id="profileNav" onclick="toggleDropdown()">
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+<span id="navUser">User</span>
+<div class="dropdown" id="dropdown">
+<a href="index.html">Profile</a>
+<a onclick="logout()">Logout</a>
+</div>
+</div>
+</div>
+</header>
+
+<!-- ORDER -->
+<div class="box">
+<h2>Delivery Details</h2>
+<input type="text" id="custName" placeholder="Enter Name"><br>
+<input type="text" id="custPhone" placeholder="Enter Phone"><br>
+<textarea id="custAddress" placeholder="Enter Address"></textarea><br>
+<button class="btn" onclick="confirmOrder()">
+Confirm Order
+</button>
+<p id="orderMsg"></p>
+</div>
+
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Taste of India</p>
+</footer>
+
+</body>
+</html>

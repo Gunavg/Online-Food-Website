@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Menu - Taste of India</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+<div class="logo">🍽 Taste of India</div>
+<div class="nav-right">
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="cart.html">Cart</a>
+<a href="login.html" id="loginBtn">Login</a>
+</nav>
+<div class="profile-nav" id="profileNav" onclick="toggleDropdown()">
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+<span id="navUser">User</span>
+<div class="dropdown" id="dropdown">
+<a href="index.html">Profile</a>
+<a onclick="logout()">Logout</a>
+</div>
+</div>
+</div>
+</header>
+<h2 align="center">Our Menu</h2>
+<br>
+<div class="menu">
+<!-- Main Course -->
+<div class="card">
+<div class="img-box">
+    <img src="https://images.pexels.com/photos/9609844/pexels-photo-9609844.jpeg" alt="Butter Chicken">
+</div>
+<h3>Butter Chicken</h3>
+<p>₹299</p>
+<button class="btn" onclick="addCart('Butter Chicken',299)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKVAwPeg2OAg1vfr7lAoScbvyMtoXSRB_8VQ&s" alt="Chicken Fried Rice">
+</div>
+<h3>Chicken Fried Rice</h3>
+<p>₹199</p>
+<button class="btn" onclick="addCart('Chicken Fried Rice',199)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://hotelbeachgarden.com/wp-content/uploads/2024/12/Veg-Szechuan-Fried-Noodles.webp" alt="Veg Noodles">
+</div>
+<h3>Veg Noodles</h3>
+<p>₹179</p>
+<button class="btn" onclick="addCart('Veg Noodles',179)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiqndQ2HaEMvSTAU0E-Yhx2GZOdAOd7JWQlg&s" alt="Chicken Biryani">
+</div>
+<h3>Chicken Biryani</h3>
+<p>₹349</p>
+<button class="btn" onclick="addCart('Chicken Biryani',349)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsnOxYBAopwRpwqeoMyI_rUWWeL4KZ9EbQkA&s" alt="Mutton Biryani">
+</div>
+<h3>Mutton Biryani</h3>
+<p>₹399</p>
+<button class="btn" onclick="addCart('Mutton Biryani',399)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2021/07/paneer-butter-masala.webp" alt="Paneer Butter Masala">
+</div>
+<h3>Paneer Butter Masala</h3>
+<p>₹279</p>
+<button class="btn" onclick="addCart('Paneer Butter Masala',279)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://lentillovingfamily.com/wp-content/uploads/2025/08/paneer-tikka-2.jpg" alt="Paneer Tikka">
+</div>
+<h3>Paneer Tikka</h3>
+<p>₹259</p>
+<button class="btn" onclick="addCart('Paneer Tikka',259)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8pJ4lVuINKePtz9FK7joQNd4l67Ja_cmYaw&s" alt="Veg Kadai">
+</div>
+<h3>Veg Kadai</h3>
+<p>₹239</p>
+<button class="btn" onclick="addCart('Veg Kadai',239)">Add</button>
+</div>
+
+<!-- Breads -->
+<div class="card">
+<div class="img-box">
+<img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2022/03/butter-naan.jpg" alt="Butter Naan">
+</div>
+<h3>Butter Naan</h3>
+<p>₹45</p>
+<button class="btn" onclick="addCart('Butter Naan',45)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGfXPIetWYYBXwIaGP_2Q9b_GkEtoLOCXi7g&s" alt="Garlic Naan">
+</div>
+<h3>Garlic Naan</h3>
+<p>₹55</p>
+<button class="btn" onclick="addCart('Garlic Naan',55)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://i.pinimg.com/736x/1a/00/4b/1a004bd6896a11f70243f382128a6368.jpg" alt="Tandoori Roti">
+</div>
+<h3>Tandoori Roti</h3>
+<p>₹30</p>
+<button class="btn" onclick="addCart('Tandoori Roti',30)">Add</button>
+</div>
+
+<!-- Snacks -->
+<div class="card">
+<div class="img-box">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950" alt="Samosa">
+</div>
+<h3>Samosa (2 pcs)</h3>
+<p>₹40</p>
+<button class="btn" onclick="addCart('Samosa',40)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2022/03/chicken-65-restaurant-style-500x375.jpg" alt="Chicken 65">
+</div>
+<h3>Chicken 65</h3>
+<p>₹199</p>
+<button class="btn" onclick="addCart('Chicken 65',199)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://theyummydelights.com/wp-content/uploads/2020/02/gobi-manchurian-8.jpg" alt="Gobi Manchurian">
+</div>
+<h3>Gobi Manchurian</h3>
+<p>₹149</p>
+<button class="btn" onclick="addCart('Gobi Manchurian',149)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://thecozycook.com/wp-content/uploads/2020/02/Copycat-McDonalds-French-Fries-.jpg" alt="French Fries">
+</div>
+<h3>French Fries</h3>
+<p>₹99</p>
+<button class="btn" onclick="addCart('French Fries',99)">Add</button>
+</div>
+
+<!-- South Indian -->
+<div class="card">
+<div class="img-box">
+<img src="https://palatesdesire.com/wp-content/uploads/2022/09/Mysore-masala-dosa-recipe@palates-desire-500x500.jpg" alt="Masala Dosa">
+</div>
+<h3>Masala Dosa</h3>
+<p>₹89</p>
+<button class="btn" onclick="addCart('Masala Dosa',89)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc" alt="Idli">
+</div>
+<h3>Idli (3 pcs)</h3>
+<p>₹60</p>
+<button class="btn" onclick="addCart('Idli',60)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZkchuSJWBrxAmUHHF7Kf-QmAMUxj9BEDoCQ&s" alt="Vada">
+</div>
+<h3>Vada (2 pcs)</h3>
+<p>₹55</p>
+<button class="btn" onclick="addCart('Vada',55)">Add</button>
+</div>
+
+<!-- Desserts -->
+<div class="card">
+<div class="img-box">
+<img src="https://static.toiimg.com/thumb/63799510.cms?imgsize=1091643&width=800&height=800" alt="Gulab Jamun">
+</div>
+<h3>Gulab Jamun</h3>
+<p>₹70</p>
+<button class="btn" onclick="addCart('Gulab Jamun',70)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Ice_cream_with_whipped_cream%2C_chocolate_syrup%2C_and_a_wafer_%28cropped%29.jpg" alt="Ice Cream">
+</div>
+<h3>Ice Cream</h3>
+<p>₹80</p>
+<button class="btn" onclick="addCart('Ice Cream',80)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://static.toiimg.com/photo/52743612.cms" alt="Rasgulla">
+</div>
+<h3>Rasgulla</h3>
+<p>₹75</p>
+<button class="btn" onclick="addCart('Rasgulla',75)">Add</button>
+</div>
+
+<!-- Beverages -->
+<div class="card">
+<div class="img-box">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwb39dnHXFMWaZpGnWUWIvlUVgdsP40iDTUQ&s" alt="Cold Coffee">
+</div>
+<h3>Cold Coffee</h3>
+<p>₹90</p>
+<button class="btn" onclick="addCart('Cold Coffee',90)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://gunjanchopra.com/content/images/2022/08/FI-2.jpg" alt="Fresh Lime Soda">
+</div>
+<h3>Fresh Lime Soda</h3>
+<p>₹60</p>
+<button class="btn" onclick="addCart('Fresh Lime Soda',60)">Add</button>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTV97haGKMKYtfnn50N1H32sNejlF-z54SdA&s" alt="Masala Tea">
+</div>
+<h3>Masala Tea</h3>
+<p>₹25</p>
+<button class="btn" onclick="addCart('Masala Tea',25)">Add</button>
+</div>
+</div>
+</div>
+</div>
+
+<footer>
+<p>© 2026 Taste of India</p>
+</footer>
+
+</body>
+</html>

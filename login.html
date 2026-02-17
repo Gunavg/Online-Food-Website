@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login - Taste of India</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+<script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">🍽 Taste of India</div>
+<div class="nav-right">
+<nav>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="cart.html">Cart</a>
+</nav>
+<div class="profile-nav" id="profileNav" onclick="toggleDropdown()">
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+<span id="navUser">User</span>
+<div class="dropdown" id="dropdown">
+<a href="index.html">Profile</a>
+<a onclick="logout()">Logout</a>
+</div>
+</div>
+</div>
+</header>
+
+<!-- LOGIN -->
+
+<div class="login-box">
+
+<h2>Login</h2>
+
+<input type="text" id="username" placeholder="Enter Username"><br>
+
+<input type="password" placeholder="Password"><br>
+
+<button class="btn" onclick="login()">Login</button>
+
+<p id="loginMsg"></p>
+
+</div>
+
+<footer>
+<p>© 2026 Taste of India</p>
+</footer>
+
+</body>
+</html>
